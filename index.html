@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Assignment 4 - classList</title>
+
+    <style>
+      /* GENERAL STYLING */
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f1f5f9;
+        color: #1e293b;
+        padding: 30px;
+        transition: 0.3s;
+      }
+
+      .container {
+        max-width: 750px;
+        margin: auto;
+      }
+
+      h1 {
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        margin-bottom: 25px;
+        color: #64748b;
+      }
+
+      /* CARD STYLING */
+
+      .card {
+        background-color: white;
+        padding: 25px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+      }
+
+      .card h2 {
+        margin-bottom: 15px;
+      }
+
+      .card p {
+        margin-bottom: 15px;
+        line-height: 1.6;
+      }
+
+      /* BUTTON STYLING */
+
+      button {
+        padding: 10px 16px;
+        margin: 5px;
+        border: none;
+        border-radius: 6px;
+        background-color: #2563eb;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background-color: #1d4ed8;
+      }
+
+      .button-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      /* TASK 1: HIGHLIGHT CLASS */
+
+      .highlight {
+        color: #92400e;
+        background-color: #fef3c7;
+        padding: 12px;
+        border-radius: 6px;
+      }
+
+      /* TASK 5: ACTIVE BUTTON CLASS */
+
+      .active-btn {
+        background-color: #16a34a;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      /* TASK 6: DARK MODE CLASS */
+
+      .dark-mode {
+        background-color: #111827;
+        color: white;
+      }
+
+      .dark-mode .card {
+        background-color: #1f2937;
+        color: white;
+      }
+
+      .dark-mode .subtitle {
+        color: #cbd5e1;
+      }
+
+      /* RESPONSIVE DESIGN */
+
+      @media (max-width: 600px) {
+        body {
+          padding: 15px;
+        }
+
+        .card {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>DOM Assignment 4</h1>
+      <p class="subtitle">classList Manipulation</p>
+
+      <!-- TASK 1, 2, 3, 4 -->
+      <section class="card">
+        <h2>Task 1–4: Highlight Paragraph</h2>
+
+        <p id="myParagraph">
+          JavaScript can dynamically change CSS classes. Try the buttons below.
+        </p>
+
+        <div class="button-group">
+          <button id="addBtn">Add Highlight</button>
+
+          <button id="removeBtn">Remove Highlight</button>
+
+          <button id="toggleBtn">Toggle Highlight</button>
+
+          <button id="checkBtn">Check Class</button>
+        </div>
+      </section>
+
+      <!-- TASK 5 -->
+      <section class="card">
+        <h2>Task 5: Button Active State</h2>
+
+        <button id="buyBtn" class="buy-btn">Buy Now</button>
+      </section>
+
+      <!-- TASK 6 -->
+      <section class="card">
+        <h2>Task 6: Dark Mode</h2>
+
+        <button id="darkModeBtn">Dark Mode</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
